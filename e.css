@@ -1,0 +1,414 @@
+*{margin: 0;}
+
+header {
+    background-color: #2e1065;
+    color: white;
+    padding: 10px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 0px 20px rgba(120, 150, 200, 05);
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.hamburger {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    color: white;
+    cursor: pointer;
+    z-index: 102;
+}
+
+.brand-name {
+    font-size: 2rem;
+    font-weight: bold;
+    margin: 0;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 1.1rem;
+    font-weight: bold;
+    transition: opacity 0.3s ease, transform 0.3s;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    transition: 0.8s ease-in;
+}
+nav:hover a{
+    opacity: 1.8;
+    filter: blur(1px);
+    transition:transform 0.3s ease-in-out;
+}
+nav a:hover {
+    /* color: #51d437; */
+    background-color: crimson;
+    padding: 5px;    
+    border-radius: 5px;
+    transform: scale(0.8s);
+    opacity: 1;
+    filter: blur(0);
+}
+
+nav a i {
+    font-size: 1.2rem;
+}
+
+#cart-count {
+    background-color:#d4af37;
+    color: white;
+    border-radius: 50%;
+    padding: 2px 6px;
+    font-size: 0.8rem;
+    margin-left: 5px;
+}
+
+/* Header Background Styles */
+
+
+.main{
+    display: flex;
+   background-color:#d4af37;
+    flex-wrap: wrap;
+
+    p{
+        color: white;
+        font-weight: bold;
+    }
+}
+.tex{
+    margin: 10px;
+}
+.tex h1{
+    color: white;
+    font-size: 3.5rem;
+}
+.text{
+    display: flex;
+    align-items: center;
+    margin: 5px 0px;
+    
+}
+input{display: flex; margin: 2px 10px;
+font-style: italic;}
+
+.ex{
+    width: auto;
+    height: auto;
+    padding: 10px;
+    background-color: #2e1065;
+    display: inline-block;
+    border-radius: 10px;
+}
+.ex h1{
+    font-size: 15px;
+    text-align: center;
+    color: white;
+    margin: 0;
+}
+.pic{
+    background-image: url(lady-removebg-preview.png);
+    height: 400px;
+    width: 300px;
+    background-repeat: no-repeat;
+    margin-left: auto;
+    flex-wrap: wrap;
+}
+
+.black{
+    background-color: black;
+    padding: 30px;
+}
+.nono{
+    color: white;
+    display: flex;
+    gap: 10px;
+    justify-content: space-around;
+}
+.be i{margin: 0px 10px;}
+
+/* Product */
+.product h2{
+    color: white;
+}
+
+.new{
+    display: flex;
+    margin: 10px;
+    flex-wrap: wrap;
+
+    h1{
+        color: white;
+    }
+}
+.bonus{
+    margin-left: auto;
+    text-align: center;
+    width: 200px;
+    color: white;
+
+    span{
+        color: red;
+        font-weight: bold;
+        font-size: 2rem;
+        align-content: center;
+    }
+}
+.bonus h1{
+        text-align: center;
+        color: white;
+}
+.new h1{
+    color: saddlebrown;
+}
+button{margin-left:auto;
+border:none;
+color: white;
+background-color: black;
+}
+.new h1{font-size: 1.5rem; color: black;}
+
+.new1{display: flex;
+gap: 10px;
+justify-content: space-evenly;
+flex-wrap: wrap;
+background-color: dimgray;
+padding: 20px;
+}
+
+.new2{
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
+    padding: 10px;
+    width: 300px;
+    background-color: rgba(255, 255, 255, 0.63);
+    transition: 0.8s ease-in;
+}
+.new2:hover{
+    transform:scale(1.03);
+    cursor: pointer;
+}
+
+.tag button{
+   padding: 10px; 
+   border: none;
+   background-color: red;
+   color: white;
+    margin-top: 5px;
+}
+
+.product h2{
+    text-align: center;
+    padding: 10px;
+    font-size: 3rem;
+}
+.product{
+background-color: #2e1065;
+}
+
+.stuff{
+ margin:;
+}
+
+/* Service */
+
+
+/* About & Contact */
+.abt{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.abt-text p{
+    color: white;
+}
+
+.contact b{
+    display: block;
+}
+
+.about h2{
+    text-align: center;
+    font-size: 2.5rem;
+    color: white;
+}
+.about{
+    justify-content: space-around;
+    background-color: #000000;
+    padding: 10px;
+}
+
+.contact{
+    margin: auto;
+}
+input{
+    height: 30px;
+    /* width: 50%; */
+    max-width: 100%;
+}
+textarea{
+    margin: 10px;
+}
+
+button{
+    font-size: 1rem;
+    font-weight: bold;
+    padding: 10px;
+   margin: 0 10px ;
+   border-radius:10px ;
+}
+button:hover{
+    background:linear-gradient(50deg, #4e9709, #51d437) ;
+}
+i{
+    color:rgb(255, 217, 0);
+}
+span{margin: 10px;
+color: white;
+font-weight: bold;
+}
+
+.image-container {
+    position: relative;
+    display: inline-block;
+}
+
+.price {
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    background-color: rgba(255, 0, 0, 0.8);
+    color: white;
+    padding: 4px 8px;
+    font-weight: bold;
+    border-radius: 4px;
+    font-size: 1rem;
+    pointer-events: none;
+}
+
+.image-price-container {
+    position: relative;
+    display: inline-block;
+    margin: 5px;
+}
+
+.price-tag {
+    position: absolute;
+    top: 5px;
+    left: 5px;
+    background-color: rgba(255, 0, 0, 0.8);
+    color: white;
+    padding: 3px 7px;
+    font-weight: bold;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    pointer-events: none;
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+    .hamburger {
+        display: block;
+        position: absolute;
+        right: 0;
+    }
+    .header-container {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    nav {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        background-color: rgb(0, 0, 0);
+        justify-content: center;
+        border-radius: 10px;
+        margin: auto;
+        padding: 0px 10px;
+    }
+    nav.show {
+        display: flex;
+    }
+    nav a {
+        margin: 10px 0;
+        text-align: center;
+    }
+    .pic{
+        justify-content: center;
+        margin: auto;
+        width: 250px;
+    }
+    .new2{
+        width: 90%;
+        margin: auto;
+    }
+    .image-container img {
+        width: 100%;
+        padding: 10px;
+        margin: auto;
+    }
+    .stuff{
+        margin: auto;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 5px;
+    }
+    .image-price-container {
+        width: 100%;
+    }
+    .image-price-container img {
+        width: 100%;
+        height: auto;
+    }
+    .new2:hover{
+    transform:scale(1.01);
+    cursor: pointer;
+}
+}
+
+@media (max-width: 480px) {
+    .tex h1 {
+        font-size: 1.5rem;
+    }
+      .image-price-container img {
+    display: grid;
+    grid-template-columns: auto auto;
+    justify-content: center;
+        /* width: 50%;
+        margin: auto;
+        justify-content: center; */
+    }
+
+
+    .product h2 {
+        font-size: 2rem;
+    }
+    .about h2 {
+        font-size: 1.5rem;
+    }
+}
+

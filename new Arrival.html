@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="e.css">
+</head>
+<style>
+    .new h1{font-size: 1.5rem; color: black;}
+
+.new1{display: flex;
+gap: 10px;
+justify-content: space-evenly;
+flex-wrap: wrap;
+background-color: dimgray;
+padding: 20px;
+}
+
+.new2{
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
+    padding: 10px;
+    width: 200px;
+    background-color: rgba(255, 255, 255, 0.63);
+    transition: 0.8s ease-in;
+}
+.new2:hover{
+    transform: translateY(10px);
+}
+
+.tag button{
+   padding: 10px;
+   border: none;
+   background-color: red;
+   color: white;
+    margin-top: 5px;
+    border-radius: 8px;
+}
+
+@media (max-width: 768px) {
+    .new1 {
+        padding: 10px;
+        gap: 5px;
+    }
+    .new2 {
+        width: 100%;
+        max-width: 250px;
+    }
+}
+
+@media (max-width: 480px) {
+    .new2 {
+        width: 100%;
+        max-width: 200px;
+    }
+}
+</style>
+<body>
+    <header>
+        <nav class="navlink">
+            <a href="e.commerce.html"><i></i><span>Home</span></a>
+            <a href="new Arrival.html"><i></i><span>Products</span></a>
+            <a href="cart.html" id="cart-link"><i class="fas fa-shopping-cart"></i> <span id="cart-count">0</span></a>
+        </nav>
+    </header>
+    <a href="e.commerce.html"><button style="padding: 10px; margin: 10px; background-color: blue; color: white; border: none; border-radius: 5px;">Back to Home</button></a>
+    <a href="#view"><div class="arrival"></a>
+    <div class="new1">
+          <div class="new2">
+            <img src="outfit1.jpg" alt="" width="200px">
+             <div class="tag"> <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> <br>
+                <b>Addidas shoe</b> <br>
+                $ 30.00 <br>
+                <button class="add-to-cart" data-name="Addidas shoe" data-price="$30.00" data-img="outfit1.jpg">Add to Cart</button> </div>
+            </div>
+            <div class="new2"><img src="lady-removebg-preview.png" alt="" width="200px">
+               <div class="tag"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><br>
+                <b>Addidas shoe</b> <br>
+                $ 30.00 <br>
+                <button class="add-to-cart" data-name="Addidas shoe" data-price="$30.00" data-img="lady-removebg-preview.png">Add to Cart</button> </div>
+            </div>
+            <div class="new2">
+                <img src="lady-removebg-preview.png" alt="" width="200px">
+                 <div class="tag"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><br>
+                <b>Addidas shoe</b> <br>
+                $ 30.00 <br>
+                <button class="add-to-cart" data-name="Addidas shoe" data-price="$30.00" data-img="lady-removebg-preview.png">Add to Cart</button> </div>
+            </div>
+            <div class="new2">
+                <img src="lady-removebg-preview.png" alt="" width="200px"> <br>
+                <div class="tag"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><br>
+                <b>Addidas shoe</b> <br>
+                $ 30.00 <br>
+                <button class="add-to-cart" data-name="Addidas shoe" data-price="$30.00" data-img="lady-removebg-preview.png">Add to Cart</button> </div>
+            </div>
+        </div>
+
+       <div class="new1">
+          <div class="new2">
+            <img src="w4.jpg" alt="" width="200px">
+             <div class="tag"> <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> <br>
+                <b>Addidas shoe</b> <br>
+                $ 30.00 <br>
+                <button class="add-to-cart" data-name="Addidas shoe" data-price="$30.00" data-img="lady-removebg-preview.png">Add to Cart</button> </div>
+            </div>
+            <div class="new2"><img src="t5.jpg" alt="" width="200px">
+               <div class="tag"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><br>
+                <b>Addidas shoe</b> <br>
+                $ 30.00 <br>
+                <button class="add-to-cart" data-name="Addidas shoe" data-price="$30.00" data-img="lady-removebg-preview.png">Add to Cart</button> </div>
+            </div>
+            <div class="new2">
+                <img src="t3.jpg" alt="" width="200px">
+                 <div class="tag"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><br>
+                <b>Addidas shoe</b> <br>
+                $ 30.00 <br>
+                <button class="add-to-cart" data-name="Addidas shoe" data-price="$30.00" data-img="lady-removebg-preview.png">Add to Cart</button> </div>
+            </div>
+            <div class="new2">
+                <img src="t4.jpg" alt="" width="200px"> <br>
+                <div class="tag"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><br>
+                <b>Addidas shoe</b> <br>
+                $ 30.00 <br>
+                <button class="add-to-cart" data-name="Addidas shoe" data-price="$30.00" data-img="lady-removebg-preview.png">Add to Cart</button> </div>
+            </div>
+              <div class="new2">
+                <img src="s2.jpg" alt="" width="200px"> <br>
+                <div class="tag"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><br>
+                <b>Addidas shoe</b> <br>
+                $ 30.00 <br>
+                <button class="add-to-cart" data-name="Addidas shoe" data-price="$30.00" data-img="lady-removebg-preview.png">Add to Cart</button> </div>
+            </div>
+        </div>
+    </div>
+
+<script>
+function addToCart(name, price, img) {
+    const cart = JSON.parse(localStorage.getItem('cart')) || [];
+    cart.push({ name, price, img });
+    localStorage.setItem('cart', JSON.stringify(cart));
+    updateCartCount();
+    alert('Item added to cart!');
+}
+
+function updateCartCount() {
+    const cart = JSON.parse(localStorage.getItem('cart')) || [];
+    const cartCount = document.getElementById('cart-count');
+    cartCount.textContent = cart.length;
+}
+
+document.addEventListener('DOMContentLoaded', function() {
+    updateCartCount();
+    document.querySelectorAll('.add-to-cart').forEach(button => {
+        button.addEventListener('click', function() {
+            const name = this.getAttribute('data-name');
+            const price = this.getAttribute('data-price');
+            const img = this.getAttribute('data-img');
+            addToCart(name, price, img);
+        });
+    });
+});
+</script>
+</body>
+</html>
